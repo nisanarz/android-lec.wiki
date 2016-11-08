@@ -8,8 +8,10 @@
 7. Theme - usually made for activities or for all application widgets.  
 
 ## Material Design:
-1. 
+1. review over some widgets  
+2. he support us to use this material design  
 
 ## git/github:
+1. 
 
 
